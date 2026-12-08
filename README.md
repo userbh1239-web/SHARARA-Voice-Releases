@@ -1,5 +1,7 @@
 # SHARARA Voice · شرارة فويس ⚡
 
+![SHARARA Voice Beta 2 promotional banner with a purple wolf and orange lightning](SHARARA-Voice-Beta-2-banner.png)
+
 **Windows · Beta 2 · v0.2.0-beta.2**
 
 [**تحميل مثبّت Windows · Download for Windows (785 MB)**](https://github.com/userbh1239-web/SHARARA-Voice-Releases/releases/download/v0.2.0-beta.2/SHARARA-Voice-Beta-2-Setup.exe) · [صفحة الإصدار · Release page](https://github.com/userbh1239-web/SHARARA-Voice-Releases/releases/tag/v0.2.0-beta.2)
@@ -37,3 +39,16 @@
 3. Launch SHARARA Voice and try a phrase in Voice Lab.
 
 This is the second beta. Share feedback in [GitHub Issues](https://github.com/userbh1239-web/SHARARA-Voice-Releases/issues).
+
+
+## لقطات من التطبيق · Screenshots
+
+| الرئيسية · Home | الأوامر الصوتية · Voice commands |
+| --- | --- |
+| ![الواجهة الرئيسية · Home screen](screenshots/home.webp) | ![قائمة الأوامر وتخصيص العبارات · Command list and custom phrases](screenshots/commands.webp) |
+
+| الإعدادات · Settings | مختبر الصوت · Voice Lab |
+| --- | --- |
+| ![خيارات الميكروفون والتفعيل · Microphone and activation settings](screenshots/settings.webp) | ![اختبار العبارات · Testing phrases in Voice Lab](screenshots/voice-lab.webp) |
+
+وضع الألعاب الظاهر في لقطة الرئيسية تحت التطوير. Game Mode is marked as under development on the Home screen.
